@@ -23,7 +23,10 @@ module Student =
         let minScore = scores |> Array.min
         let maxScore = scores |> Array.max
         {
-            Name = Name
+            // [Claude Code explaining] This was `Name = Name`. The left side is
+            //   the record FIELD (capital N). The right side must be the value
+            //   from line 16, `name` (lowercase). F# names are case-sensitive.
+            Name = name
             Id = id
             MeanScore = meanScore
             MinScore = minScore
